@@ -50,7 +50,7 @@ When `idns` retrieves a zonefile from IPFS it carries out the following checks t
 
 ## Maintainers
 
-Jim McDonald: [@mcdee](https://github.com/mcdee).
+Chris Berry: [@bez625](https://github.com/Bez625).
 
 ## Contribute
 
